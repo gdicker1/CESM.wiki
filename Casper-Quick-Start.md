@@ -24,7 +24,7 @@ cp cime_userconfig/* ~/.cime
 
 5. Modify the FMS Makefile so NETCDF modules get included. If this isn't done, the build will complain about not being able to find `diag_grid_mod.mod` and there will be an empty `-I` flag.
     * From the the repo directory edit `libraries/FMS/Makefile.cesm`
-    * Go to line 160 and change
+    * Go to line 160 and change from the first code block to the second.
 ```
 FFLAGS += -I$(INC_NETCDF)
 CFLAGS += -I$(INC_NETCDF)
